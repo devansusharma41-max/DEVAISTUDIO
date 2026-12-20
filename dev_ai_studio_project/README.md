@@ -14,7 +14,7 @@ This is a **planning/configuration starter pack**, not a finished production app
 - Security checklist and environment-variable template
 
 ## Admin account
-Initial admin email: `devansusharma@gmail.com`
+Initial admin email: `devansusharma41@gmail.com`
 
 No password is stored in this ZIP. Set the admin password through a secure registration/invite flow or deployment secret manager. Never commit passwords, API keys, QR payment secrets, or `.env` files to GitHub.
 
